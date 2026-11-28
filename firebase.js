@@ -45,7 +45,8 @@ const sketchbooks = [
   { id: "heliocanvas", name: "heliocanvas-sketches" },
    { id: "wurm", name: "wurm-sketches" },
   { id: "yourlocalstarbucks", name: "yourlocalstarbucks-sketches" },
-   { id: "paula", name: "paula-sketches" }
+   { id: "paula", name: "paula-sketches" },
+    { id: "anclar16", name: "anclar16-sketches" }
  
 ];
 
