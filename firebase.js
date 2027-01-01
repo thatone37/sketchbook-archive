@@ -47,7 +47,8 @@ const sketchbooks = [
   { id: "yourlocalstarbucks", name: "yourlocalstarbucks-sketches" },
    { id: "paula", name: "paula-sketches" },
     { id: "anclar16", name: "anclar16-sketches" },
-   { id: "prannu", name: "prannu-sketches" }
+   { id: "prannu", name: "prannu-sketches" },
+   { id: "pinkalpaca", name: "pinkalpaca-sketches" }
  
 ];
 
